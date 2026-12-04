@@ -71,7 +71,7 @@ dd { margin: 0; color: var(--muted); }
     Times are local (PST). PT = pass-through, ZS = zero-suppressed, ? = not known.</p>
 
   <div class="bar">
-    <input id="q" type="search" placeholder="Search all columns (e.g. series13, L0, Gignac)">
+    <input id="q" type="search" placeholder="Search all columns (e.g. series13, L0, eberzin)">
     <label>TS <select id="fts"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option></select></label>
     <label>ECal <select id="fecal"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option><option value="ZS">has ZS</option><option value="PT">has PT</option></select></label>
     <label>ECal layer <select id="flayer"><option value="">any</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option></select></label>
@@ -113,7 +113,7 @@ const COLS = [
   ["MINUTES", "Run length in minutes (stop minus start)."],
   ["EVENTS", "Recorded events, if known."],
   ["SIZE_GB", "Raw file size in GB."],
-  ["STARTED_BY", "Who started the run."],
+  ["STARTED_BY", "Username of who started the run (nw01 account)."],
   ["TS", "Trigger scintillator readout: PT, ZS, or empty if not read out."],
   ["ECAL", "ECal layers and mode, e.g. \"L0-L3 PT\" or \"L1 ZS; L2-L3 PT\". Empty if not read out."],
   ["HCAL", "HCal ROCs and mode, e.g. \"ROC0-3 PT\". Empty if not read out."],
