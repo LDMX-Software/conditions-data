@@ -1,0 +1,44 @@
+# ESA 2026 run log
+
+One row per run of the ESA 2026 cosmic stand in `runs.csv`.
+Browse, sort and filter it at
+https://ldmx-software.github.io/conditions-data/RunLog/esa26/
+(`index.html` in this directory). GitHub also shows `runs.csv` as a searchable table.
+
+## Columns
+
+| Column | Content |
+|---|---|
+| `RUN` | Run number (`Run_N_YYYYMMDD_HHMMSS.dat`) |
+| `START` | Start, local time (PST), `YYYY-MM-DD HH:MM`, from the file name |
+| `MINUTES` | Run length (file close minus start) |
+| `EVENTS` | Recorded events, if known |
+| `SIZE_GB` | Raw file size |
+| `STARTED_BY` | Who started the run |
+| `TS` | Trigger scintillator: `PT`, `ZS`, or empty if not read out |
+| `ECAL` | Layers and mode, e.g. `L0-L3 PT` or `L1 ZS; L2-L3 PT`; empty if not read out |
+| `HCAL` | ROCs and mode, e.g. `ROC0-3 PT`; empty if not read out |
+| `SAMPLES` | Samples per readout |
+| `TRIGGER` | Trigger source, e.g. `HCal`, `1 kHz random`, `charge injection` |
+| `REASON` | Why the run was taken (series name, test, calibration) |
+| `NOTES` | Problems, settings, data quality |
+
+`PT` = pass-through, `ZS` = zero-suppressed, `?` = not known. Separate parts
+with `;` so the page shows them as separate tags.
+
+## Adding a run
+
+Append one line per run, in run order. Either
+
+- edit `runs.csv` on GitHub (pencil icon) and paste the line, or
+- open "Add a run" at the bottom of the page, fill in the fields, copy the
+  generated line and paste it into `runs.csv`.
+
+Fields with commas must be in double quotes (the page does this for you).
+
+## Backfill
+
+Runs 197 to 779 were filled on 04-Dec-2026: `START`, `MINUTES`, `SIZE_GB` from
+the raw files on S3DF, `EVENTS` from the offline data-quality pass where it
+ran, the rest from the DAQ run logs, shift talks and analysis notes. Unknown
+systems are `?`; other empty fields are unknown too. Please fill in what you know.

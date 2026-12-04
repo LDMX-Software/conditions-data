@@ -40,3 +40,7 @@ These index files are CSV files and have the following columns.
 - `FIRST_RUN`: integer value of first run number for which these values are valid (_inclusive_)
 - `LAST_RUN`: integer value of last run number for which these values are valid (_inclusive_)
 - `RUNTYPE`: string value of either `MC` or `DATA` to signal that these values are valid for either MC samples or real data samples
+
+## Run logs
+`RunLog/<campaign>/runs.csv` lists the runs of a data-taking campaign (start, length, systems read out, zero suppression, who started it, reason, notes).
+The page `RunLog/<campaign>/index.html` shows it as a sortable, filterable table, e.g. https://ldmx-software.github.io/conditions-data/RunLog/esa26/

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESA26 Run Log</title>
+<style>
+:root {
+  --bg: #fbfbfa; --fg: #1d1f21; --muted: #6a6f75; --line: #e2e3e5; --head: #f1f2f3;
+  --accent: #2f6fb3; --pt: #e8f0fa; --pt-fg: #1f4f86; --zs: #fdf1e3; --zs-fg: #8a4b0f;
+  --hover: #f5f7fa; --input: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17191b; --fg: #e6e7e8; --muted: #9aa0a6; --line: #2e3236; --head: #202326;
+    --accent: #7fb0e6; --pt: #1e2c3c; --pt-fg: #a9c9ee; --zs: #3a2a17; --zs-fg: #f0c48e;
+    --hover: #1e2124; --input: #1d2023;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 1500px; margin: 0 auto; padding: 20px 16px 48px; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 16px; }
+a { color: var(--accent); }
+.bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 12px 0; }
+.bar label { color: var(--muted); font-size: 13px; }
+input, select, textarea { font: inherit; color: var(--fg); background: var(--input);
+  border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+#q { width: min(360px, 100%); }
+button { font: inherit; cursor: pointer; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--head); color: var(--fg); padding: 5px 10px; }
+button.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.stats { color: var(--muted); font-size: 13px; }
+.stats b { color: var(--fg); font-variant-numeric: tabular-nums; }
+.wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 1100px; }
+th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--head); position: sticky; top: 0; font-weight: 600; font-size: 12px;
+  text-transform: uppercase; letter-spacing: .03em; cursor: pointer; white-space: nowrap; user-select: none; }
+th .dir { color: var(--muted); }
+#filt th { top: 31px; padding: 4px; cursor: default; text-transform: none; }
+#filt input { width: 100%; min-width: 50px; padding: 3px 6px; font-size: 12px; font-weight: 400; }
+tbody tr:hover { background: var(--hover); }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.nowrap { white-space: nowrap; }
+td.notes { min-width: 220px; max-width: 480px; }
+td.mid { min-width: 90px; max-width: 170px; }
+.tag { display: inline-block; padding: 0 6px; border-radius: 4px; font-size: 12px; margin: 1px 0; white-space: nowrap; }
+.tag.pt { background: var(--pt); color: var(--pt-fg); }
+.tag.zs { background: var(--zs); color: var(--zs-fg); }
+.tag.other { background: var(--head); }
+details { margin: 18px 0; border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
+summary { cursor: pointer; font-weight: 600; }
+.form { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px 14px; margin-top: 12px; }
+.form label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); }
+.form .wide { grid-column: 1 / -1; }
+#row { width: 100%; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 10px 0 0; }
+dt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+dd { margin: 0; color: var(--muted); }
+#err { color: #c0392b; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ESA26 run log</h1>
+  <p class="sub">Cosmic-stand runs at ESA, 2026. Data: <a href="runs.csv">runs.csv</a>
+    (<a href="https://github.com/LDMX-Software/conditions-data/blob/main/RunLog/esa26/runs.csv">on GitHub</a>).
+    Times are local (PST). PT = pass-through, ZS = zero-suppressed, ? = not known.</p>
+
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search all columns (e.g. series13, L0, Elizabeth)">
+    <label>TS <select id="fts"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option></select></label>
+    <label>ECal <select id="fecal"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option><option value="ZS">has ZS</option><option value="PT">has PT</option></select></label>
+    <label>ECal layer <select id="flayer"><option value="">any</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option></select></label>
+    <label>HCal <select id="fhcal"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option><option value="ZS">has ZS</option><option value="PT">has PT</option></select></label>
+    <label>From <input id="ffrom" type="date"></label>
+    <label>To <input id="fto" type="date"></label>
+    <button id="reset">Reset</button>
+  </div>
+  <div class="bar stats" id="stats"></div>
+  <p id="err"></p>
+
+  <div class="wrap"><table>
+    <thead><tr id="head"></tr><tr id="filt"></tr></thead>
+    <tbody id="body"></tbody>
+  </table></div>
+
+  <details id="add">
+    <summary>Add a run</summary>
+    <p class="sub" style="margin-top:8px">Fill in the fields, copy the line, then append it to
+      <a id="edit" href="https://github.com/LDMX-Software/conditions-data/edit/main/RunLog/esa26/runs.csv" target="_blank" rel="noopener">runs.csv on GitHub</a>
+      (keep rows in run order). The page shows the new row once the commit is on main.</p>
+    <div class="form" id="form"></div>
+    <div class="bar">
+      <textarea id="row" rows="2" readonly></textarea>
+    </div>
+    <div class="bar"><button class="primary" id="copy">Copy line</button><span class="stats" id="copied"></span></div>
+  </details>
+
+  <details>
+    <summary>Columns</summary>
+    <dl id="legend"></dl>
+  </details>
+</main>
+<script>
+const COLS = [
+  ["RUN", "Run number (file Run_N_YYYYMMDD_HHMMSS.dat)."],
+  ["START", "Start, local time (PST), YYYY-MM-DD HH:MM, from the file name."],
+  ["MINUTES", "Run length in minutes (stop minus start)."],
+  ["EVENTS", "Recorded events, if known."],
+  ["SIZE_GB", "Raw file size in GB."],
+  ["STARTED_BY", "Who started the run."],
+  ["TS", "Trigger scintillator readout: PT, ZS, or empty if not read out."],
+  ["ECAL", "ECal layers and mode, e.g. \"L0-L3 PT\" or \"L1 ZS; L2-L3 PT\". Empty if not read out."],
+  ["HCAL", "HCal ROCs and mode, e.g. \"ROC0-3 PT\". Empty if not read out."],
+  ["SAMPLES", "Samples per readout."],
+  ["TRIGGER", "Trigger source, e.g. HCal, 1 kHz random, charge injection."],
+  ["REASON", "Why the run was taken (series name, test, calibration)."],
+  ["NOTES", "Problems, settings, data quality."],
+];
+const NAMES = COLS.map(c => c[0]);
+const NUM = new Set(["RUN", "MINUTES", "EVENTS", "SIZE_GB"]);
+let rows = [], sortKey = "RUN", sortDir = -1;
+
+function parseCSV(text) {
+  const out = []; let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; }
+      else f += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(f); f = ""; out.push(row); row = [];
+    } else f += c;
+  }
+  if (f !== "" || row.length) { row.push(f); out.push(row); }
+  return out.filter(r => r.length > 1 || (r[0] || "").trim() !== "")
+            .filter(r => !(r[0] || "").startsWith("#"));
+}
+
+function csvField(v) {
+  v = (v ?? "").toString();
+  return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+}
+
+function esc(s) {
+  return (s ?? "").toString().replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function tags(v) {
+  if (!v) return "";
+  return v.split(";").map(p => p.trim()).filter(Boolean).map(p => {
+    const cls = /\bZS\b/.test(p) ? "zs" : /\bPT\b/.test(p) ? "pt" : "other";
+    return `<span class="tag ${cls}">${esc(p)}</span>`;
+  }).join(" ");
+}
+
+function layers(v) {  // "L1 ZS; L2-L3 PT" -> Set(L1, L2, L3)
+  const s = new Set();
+  for (const m of (v || "").matchAll(/L(\d)(?:\s*-\s*L?(\d))?/g)) {
+    for (let i = +m[1]; i <= +(m[2] ?? m[1]); i++) s.add("L" + i);
+  }
+  return s;
+}
+
+function colMatch(v, f) {  // numbers: ">=30", "<5", "751-780", "12"; text: all words contained
+  f = f.trim(); if (!f) return true;
+  v = (v ?? "").toString();
+  let m;
+  if ((m = f.match(/^(>=|<=|>|<|=)\s*(-?[\d.]+)$/))) {
+    const x = parseFloat(v); if (isNaN(x)) return false; const y = parseFloat(m[2]);
+    return { ">=": x >= y, "<=": x <= y, ">": x > y, "<": x < y, "=": x === y }[m[1]];
+  }
+  if ((m = f.match(/^(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)$/))) {
+    const x = parseFloat(v); return x >= parseFloat(m[1]) && x <= parseFloat(m[2]);
+  }
+  if (f === "-") return v.trim() === "";  // "-" = empty field
+  const lv = v.toLowerCase();
+  return f.toLowerCase().split(/\s+/).every(t => lv.includes(t));
+}
+
+function sysMatch(v, f) {
+  if (!f) return true;
+  if (f === "in") return v.trim() !== "" && v.trim() !== "?";
+  if (f === "out") return v.trim() === "";
+  return new RegExp("\\b" + f + "\\b").test(v);
+}
+
+function render() {
+  const q = document.getElementById("q").value.toLowerCase().trim();
+  const fts = document.getElementById("fts").value, fe = document.getElementById("fecal").value,
+        fh = document.getElementById("fhcal").value,
+        from = document.getElementById("ffrom").value, to = document.getElementById("fto").value,
+        fl = document.getElementById("flayer").value;
+  const cf = {}; document.querySelectorAll("#filt input").forEach(i => { if (i.value.trim()) cf[i.dataset.k] = i.value; });
+  const terms = q ? q.split(/\s+/) : [];
+  let list = rows.filter(r => {
+    if (terms.length) { const s = NAMES.map(k => r[k]).join(" ").toLowerCase(); if (!terms.every(t => s.includes(t))) return false; }
+    if (!sysMatch(r.TS, fts) || !sysMatch(r.ECAL, fe) || !sysMatch(r.HCAL, fh)) return false;
+    if (fl && !layers(r.ECAL).has(fl)) return false;
+    for (const k in cf) if (!colMatch(r[k], cf[k])) return false;
+    const d = (r.START || "").slice(0, 10);
+    if (from && d < from) return false;
+    if (to && d > to) return false;
+    return true;
+  });
+  list.sort((a, b) => {
+    let x = a[sortKey], y = b[sortKey];
+    if (NUM.has(sortKey)) { x = parseFloat(x); y = parseFloat(y); x = isNaN(x) ? -Infinity : x; y = isNaN(y) ? -Infinity : y; }
+    return (x < y ? -1 : x > y ? 1 : 0) * sortDir || (parseInt(a.RUN) - parseInt(b.RUN)) * sortDir;
+  });
+  const h = list.reduce((s, r) => s + (parseFloat(r.MINUTES) || 0), 0) / 60;
+  const gb = list.reduce((s, r) => s + (parseFloat(r.SIZE_GB) || 0), 0);
+  document.getElementById("stats").innerHTML =
+    `<span><b>${list.length}</b> of ${rows.length} runs</span><span><b>${h.toFixed(1)}</b> h</span><span><b>${(gb / 1000).toFixed(2)}</b> TB</span>`;
+  document.getElementById("head").innerHTML = NAMES.map(k =>
+    `<th data-k="${k}">${k.replace("_", " ").toLowerCase()} <span class="dir">${k === sortKey ? (sortDir > 0 ? "▲" : "▼") : ""}</span></th>`).join("");
+  document.getElementById("body").innerHTML = list.map(r => "<tr>" + NAMES.map(k => {
+    if (k === "TS" || k === "ECAL" || k === "HCAL") return `<td>${tags(r[k])}</td>`;
+    if (NUM.has(k)) return `<td class="num">${esc(r[k])}</td>`;
+    if (k === "NOTES" || k === "REASON") return `<td class="notes">${esc(r[k])}</td>`;
+    return `<td class="${k === "START" ? "nowrap" : "mid"}">${esc(r[k])}</td>`;
+  }).join("") + "</tr>").join("");
+}
+
+function buildForm() {
+  const form = document.getElementById("form");
+  form.innerHTML = NAMES.map(k => {
+    const wide = (k === "REASON" || k === "NOTES") ? ' class="wide"' : "";
+    const ph = { START: "2026-12-04 09:30", ECAL: "L0-L3 PT", HCAL: "ROC0-3 PT", TS: "PT", TRIGGER: "HCal" }[k] || "";
+    return `<label${wide}>${k}<input data-k="${k}" placeholder="${ph}"></label>`;
+  }).join("");
+  form.addEventListener("input", () => {
+    document.getElementById("row").value = NAMES.map(k => csvField(form.querySelector(`[data-k=${k}]`).value.trim())).join(",");
+  });
+  document.getElementById("copy").onclick = async () => {
+    const t = document.getElementById("row");
+    try { await navigator.clipboard.writeText(t.value); } catch (e) { t.select(); document.execCommand("copy"); }
+    document.getElementById("copied").textContent = "Copied";
+    setTimeout(() => document.getElementById("copied").textContent = "", 1500);
+  };
+}
+
+document.getElementById("legend").innerHTML = COLS.map(([k, d]) => `<dt>${k}</dt><dd>${esc(d)}</dd>`).join("");
+buildForm();
+document.getElementById("filt").innerHTML = NAMES.map(k =>
+  `<th><input data-k="${k}" placeholder="${NUM.has(k) ? ">=, <, a-b" : "filter"}" title="Text: words contained; numbers: >=30, <5, 751-780; '-' = empty"></th>`).join("");
+document.getElementById("filt").addEventListener("input", render);
+document.getElementById("head").addEventListener("click", e => {
+  const th = e.target.closest("th"); if (!th) return;
+  const k = th.dataset.k; sortDir = (k === sortKey) ? -sortDir : (NUM.has(k) || k === "START" ? -1 : 1); sortKey = k; render();
+});
+["q", "fts", "fecal", "flayer", "fhcal", "ffrom", "fto"].forEach(id => document.getElementById(id).addEventListener("input", render));
+document.getElementById("reset").onclick = () => {
+  ["q", "ffrom", "fto"].forEach(id => document.getElementById(id).value = "");
+  ["fts", "fecal", "flayer", "fhcal"].forEach(id => document.getElementById(id).value = "");
+  document.querySelectorAll("#filt input").forEach(i => i.value = "");
+  render();
+};
+
+fetch("runs.csv", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }).then(t => {
+  const data = parseCSV(t), head = data.shift().map(s => s.trim());
+  rows = data.map(r => Object.fromEntries(head.map((k, i) => [k, (r[i] ?? "").trim()])));
+  render();
+}).catch(e => {
+  document.getElementById("err").textContent = "Could not load runs.csv (" + e.message + "). Open the page through a web server, not as a local file.";
+});
+</script>
+</body>
+</html>
