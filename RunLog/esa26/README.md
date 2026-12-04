@@ -41,7 +41,11 @@ Fields with commas must be in double quotes (the page does this for you).
 
 Runs 197 to 779 were filled on 04-Dec-2026: `START`, `MINUTES`, `SIZE_GB` from
 the raw files on S3DF, `EVENTS` from the offline data-quality pass where it
-ran, `STARTED_BY` from the owner of the raw file on the DAQ server where it was
-still there, the rest from the DAQ run logs, scan logs, shift talks and
-analysis notes. Unknown
+ran. Which systems were read out comes from the run configuration stored at
+the start of each raw file (`read out` where layers or mode are not known).
+`STARTED_BY` comes from the raw file owner on the DAQ server where the file was
+still there, and otherwise from how the run was started: runs from the GUI
+software environment were taken by the TS (Elizabeth Berzin) or tracker
+(Matthew Gignac) groups, headless runs by Tamas Vami. The rest is from the DAQ
+run logs, scan logs, shift talks and analysis notes. Unknown
 systems are `?`; other empty fields are unknown too. Please fill in what you know.
