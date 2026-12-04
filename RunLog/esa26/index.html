@@ -71,11 +71,12 @@ dd { margin: 0; color: var(--muted); }
     Times are local (PST). PT = pass-through, ZS = zero-suppressed, ? = not known.</p>
 
   <div class="bar">
-    <input id="q" type="search" placeholder="Search all columns (e.g. series13, L0, Elizabeth)">
+    <input id="q" type="search" placeholder="Search all columns (e.g. series13, L0, Gignac)">
     <label>TS <select id="fts"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option></select></label>
     <label>ECal <select id="fecal"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option><option value="ZS">has ZS</option><option value="PT">has PT</option></select></label>
     <label>ECal layer <select id="flayer"><option value="">any</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option></select></label>
     <label>HCal <select id="fhcal"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option><option value="ZS">has ZS</option><option value="PT">has PT</option></select></label>
+    <label>Tracker <select id="ftrk"><option value="">any</option><option value="in">read out</option><option value="out">not read out</option></select></label>
     <label>From <input id="ffrom" type="date"></label>
     <label>To <input id="fto" type="date"></label>
     <button id="reset">Reset</button>
@@ -116,6 +117,7 @@ const COLS = [
   ["TS", "Trigger scintillator readout: PT, ZS, or empty if not read out."],
   ["ECAL", "ECal layers and mode, e.g. \"L0-L3 PT\" or \"L1 ZS; L2-L3 PT\". Empty if not read out."],
   ["HCAL", "HCal ROCs and mode, e.g. \"ROC0-3 PT\". Empty if not read out."],
+  ["TRACKER", "Tracker FEBs read out, e.g. \"FEB0\". Empty if not read out."],
   ["SAMPLES", "Samples per readout."],
   ["TRIGGER", "Trigger source, e.g. HCal, 1 kHz random, charge injection."],
   ["REASON", "Why the run was taken (series name, test, calibration)."],
@@ -197,12 +199,12 @@ function render() {
   const fts = document.getElementById("fts").value, fe = document.getElementById("fecal").value,
         fh = document.getElementById("fhcal").value,
         from = document.getElementById("ffrom").value, to = document.getElementById("fto").value,
-        fl = document.getElementById("flayer").value;
+        fl = document.getElementById("flayer").value, ft = document.getElementById("ftrk").value;
   const cf = {}; document.querySelectorAll("#filt input").forEach(i => { if (i.value.trim()) cf[i.dataset.k] = i.value; });
   const terms = q ? q.split(/\s+/) : [];
   let list = rows.filter(r => {
     if (terms.length) { const s = NAMES.map(k => r[k]).join(" ").toLowerCase(); if (!terms.every(t => s.includes(t))) return false; }
-    if (!sysMatch(r.TS, fts) || !sysMatch(r.ECAL, fe) || !sysMatch(r.HCAL, fh)) return false;
+    if (!sysMatch(r.TS, fts) || !sysMatch(r.ECAL, fe) || !sysMatch(r.HCAL, fh) || !sysMatch(r.TRACKER, ft)) return false;
     if (fl && !layers(r.ECAL).has(fl)) return false;
     for (const k in cf) if (!colMatch(r[k], cf[k])) return false;
     const d = (r.START || "").slice(0, 10);
@@ -222,7 +224,7 @@ function render() {
   document.getElementById("head").innerHTML = NAMES.map(k =>
     `<th data-k="${k}">${k.replace("_", " ").toLowerCase()} <span class="dir">${k === sortKey ? (sortDir > 0 ? "▲" : "▼") : ""}</span></th>`).join("");
   document.getElementById("body").innerHTML = list.map(r => "<tr>" + NAMES.map(k => {
-    if (k === "TS" || k === "ECAL" || k === "HCAL") return `<td>${tags(r[k])}</td>`;
+    if (k === "TS" || k === "ECAL" || k === "HCAL" || k === "TRACKER") return `<td>${tags(r[k])}</td>`;
     if (NUM.has(k)) return `<td class="num">${esc(r[k])}</td>`;
     if (k === "NOTES" || k === "REASON") return `<td class="notes">${esc(r[k])}</td>`;
     return `<td class="${k === "START" ? "nowrap" : "mid"}">${esc(r[k])}</td>`;
@@ -256,10 +258,10 @@ document.getElementById("head").addEventListener("click", e => {
   const th = e.target.closest("th"); if (!th) return;
   const k = th.dataset.k; sortDir = (k === sortKey) ? -sortDir : (NUM.has(k) || k === "START" ? -1 : 1); sortKey = k; render();
 });
-["q", "fts", "fecal", "flayer", "fhcal", "ffrom", "fto"].forEach(id => document.getElementById(id).addEventListener("input", render));
+["q", "fts", "fecal", "flayer", "fhcal", "ftrk", "ffrom", "fto"].forEach(id => document.getElementById(id).addEventListener("input", render));
 document.getElementById("reset").onclick = () => {
   ["q", "ffrom", "fto"].forEach(id => document.getElementById(id).value = "");
-  ["fts", "fecal", "flayer", "fhcal"].forEach(id => document.getElementById(id).value = "");
+  ["fts", "fecal", "flayer", "fhcal", "ftrk"].forEach(id => document.getElementById(id).value = "");
   document.querySelectorAll("#filt input").forEach(i => i.value = "");
   render();
 };

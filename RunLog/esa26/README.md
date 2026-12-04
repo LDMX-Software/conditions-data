@@ -18,6 +18,7 @@ https://ldmx-software.github.io/conditions-data/RunLog/esa26/
 | `TS` | Trigger scintillator: `PT`, `ZS`, or empty if not read out |
 | `ECAL` | Layers and mode, e.g. `L0-L3 PT` or `L1 ZS; L2-L3 PT`; empty if not read out |
 | `HCAL` | ROCs and mode, e.g. `ROC0-3 PT`; empty if not read out |
+| `TRACKER` | FEBs read out, e.g. `FEB0`; empty if not read out |
 | `SAMPLES` | Samples per readout |
 | `TRIGGER` | Trigger source, e.g. `HCal`, `1 kHz random`, `charge injection` |
 | `REASON` | Why the run was taken (series name, test, calibration) |
@@ -40,5 +41,7 @@ Fields with commas must be in double quotes (the page does this for you).
 
 Runs 197 to 779 were filled on 04-Dec-2026: `START`, `MINUTES`, `SIZE_GB` from
 the raw files on S3DF, `EVENTS` from the offline data-quality pass where it
-ran, the rest from the DAQ run logs, shift talks and analysis notes. Unknown
+ran, `STARTED_BY` from the owner of the raw file on the DAQ server where it was
+still there, the rest from the DAQ run logs, scan logs, shift talks and
+analysis notes. Unknown
 systems are `?`; other empty fields are unknown too. Please fill in what you know.
