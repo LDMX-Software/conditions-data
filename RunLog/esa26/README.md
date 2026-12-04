@@ -14,7 +14,7 @@ https://ldmx-software.github.io/conditions-data/RunLog/esa26/
 | `MINUTES` | Run length (file close minus start) |
 | `EVENTS` | Recorded events, if known |
 | `SIZE_GB` | Raw file size |
-| `STARTED_BY` | Who started the run |
+| `STARTED_BY` | Username of who started the run (nw01 account) |
 | `TS` | Trigger scintillator: `PT`, `ZS`, or empty if not read out |
 | `ECAL` | Layers and mode, e.g. `L0-L3 PT` or `L1 ZS; L2-L3 PT`; empty if not read out |
 | `HCAL` | ROCs and mode, e.g. `ROC0-3 PT`; empty if not read out |
@@ -45,7 +45,7 @@ ran. Which systems were read out comes from the run configuration stored at
 the start of each raw file (`read out` where layers or mode are not known).
 `STARTED_BY` comes from the raw file owner on the DAQ server where the file was
 still there, and otherwise from how the run was started: runs from the GUI
-software environment were taken by the TS (Elizabeth Berzin) or tracker
-(Matthew Gignac) groups, headless runs by Tamas Vami. The rest is from the DAQ
+software environment were taken by the TS (`eberzin`) or tracker
+(`mgignac`) groups, headless runs by `tamasvami`. The rest is from the DAQ
 run logs, scan logs, shift talks and analysis notes. Unknown
 systems are `?`; other empty fields are unknown too. Please fill in what you know.
