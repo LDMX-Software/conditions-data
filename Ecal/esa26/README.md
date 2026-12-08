@@ -1,6 +1,6 @@
 # ECal, ESA 2026 cosmic stand
 
-Conditions for ECal layers 0, 2 and 3 of the ESA 2026 cosmic stand, loaded in
+Conditions for ECal layers 0 to 3 of the ESA 2026 cosmic stand, loaded in
 ldmx-sw by `LDMX.Ecal.esa26_conditions.esa26_recon_conditions()`. Cell IDs
 follow `EcalDetectorMap.esa26()`.
 
@@ -32,6 +32,18 @@ EcalReconConditions tables (`DetID,ADC_PEDESTAL,ADC_GAIN,TOT_PEDESTAL,TOT_GAIN`)
   0: ADC pedestal per channel from the 22-Nov-26 100 V calibration set (taken
   right after the pedestal leveling at 14:00), default gains (0.3125 fC/ADC).
   Runs before 590 had unleveled layer 0 pedestals and get no layer 0 rows.
+- `index_v1_4_0.csv`: adds layer 1 (ROCs 0, 1, 3, 4, 276 cells) from run 880.
+  Runs 230-879 are unchanged. From run 880 `v1_4_0/pedestals_20261208.csv` has:
+  - layer 1: mean ADC per channel of a 1000-event pedestal run at 100 V, taken
+    after the pedestal leveling of 08-Dec-26 08:00, default gains
+    (0.3125 fC/ADC). 12 edge channels have no cell in `EcalDetectorMap.esa26()`.
+  - layers 0, 2 and 3: pedestals measured right before run 880 (ZS threshold
+    minus 4 ADC), gains unchanged. 25 channels masked in the readout keep their
+    old value. Layers 0 and 2 move by 0 to 2 ADC, layer 3 by -24 to +5 ADC
+    (10 to 90%).
+  - Layer 3 pedestals drift from run to run (several ADC from about run 714, up
+    to 20 ADC from about run 794), so layer 3 amplitudes are only reliable close
+    to run 880. Layer 1 has no rows before run 880.
 
 ## alignment
 
