@@ -600,3 +600,280 @@ RUN,START,MINUTES,EVENTS,SIZE_GB,STARTED_BY,TS,ECAL,HCAL,TRACKER,SAMPLES,TRIGGER
 794,2026-12-04 05:25,30,893524,25.349,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
 795,2026-12-04 05:59,30,891611,25.295,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
 796,2026-12-04 06:34,30,,25.372,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+797,2026-12-04 07:08,30,894794,25.386,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+798,2026-12-04 07:42,30,894503,25.379,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+799,2026-12-04 08:16,30,895060,25.392,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+800,2026-12-04 08:51,30,893856,25.362,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+801,2026-12-04 09:32,30,894685,25.387,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+802,2026-12-04 10:11,30,896392,25.433,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+803,2026-12-04 10:57,30,896003,25.424,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+804,2026-12-04 11:34,30,899011,25.511,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+805,2026-12-04 12:18,30,900692,25.558,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+806,2026-12-04 12:52,30,897921,25.479,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+807,2026-12-04 13:26,30,904487,25.666,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+808,2026-12-04 14:00,30,905507,25.693,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+809,2026-12-04 14:35,30,903954,25.649,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+810,2026-12-04 15:09,30,903669,25.642,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+811,2026-12-04 15:43,30,898281,25.486,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+812,2026-12-04 16:17,30,900663,25.554,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+813,2026-12-04 16:51,30,896098,25.424,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+814,2026-12-04 17:25,30,891294,25.287,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+815,2026-12-04 17:59,30,885839,25.132,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+816,2026-12-04 18:34,30,887263,25.171,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+817,2026-12-04 19:08,30,887111,25.167,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+818,2026-12-04 19:42,30,884615,25.096,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+819,2026-12-04 20:16,30,883589,25.066,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+820,2026-12-04 20:50,30,885933,25.133,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+821,2026-12-04 21:24,30,884897,25.104,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+822,2026-12-04 21:58,30,888549,25.208,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+823,2026-12-04 22:32,30,888037,25.193,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+824,2026-12-04 23:06,30,889847,25.244,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+825,2026-12-04 23:40,30,889745,25.241,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+826,2026-12-05 00:14,30,891326,25.286,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+827,2026-12-05 00:48,30,892766,25.326,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+828,2026-12-05 01:22,30,892558,25.321,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+829,2026-12-05 01:57,30,892568,25.321,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+830,2026-12-05 02:31,30,893421,25.345,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+831,2026-12-05 03:05,30,895256,25.397,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+832,2026-12-05 03:39,30,895346,25.400,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+833,2026-12-05 04:13,30,896709,25.439,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+834,2026-12-05 04:47,30,896824,25.442,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+835,2026-12-05 05:21,30,895088,25.394,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+836,2026-12-05 05:55,30,896067,25.420,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+837,2026-12-05 06:29,30,894511,25.375,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+838,2026-12-05 07:03,30,896638,25.436,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+839,2026-12-05 07:38,30,898592,25.492,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+840,2026-12-05 08:12,30,899232,25.511,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+841,2026-12-05 08:46,30,897390,25.459,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63
+842,2026-12-05 09:20,30,900031,25.535,tamasvami,PT,L0-L3 PT,ROC0-3 PT,,"ECal 3, HCal 5",HCal trigger,Series13 (92 x 30 min) with MinRoRSpacing 600,L1OFFSET 63; last series13 run
+843,2026-12-05 09:57,45,1344869,10.155,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),45 min CI candidate run; First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+844,2026-12-05 10:46,30,893752,6.749,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+845,2026-12-05 11:20,30,893883,6.750,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+846,2026-12-05 11:53,30,891535,6.734,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+847,2026-12-05 12:27,30,891463,6.731,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+848,2026-12-05 13:01,30,892462,6.737,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+849,2026-12-05 13:34,30,894098,6.752,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+850,2026-12-05 14:08,30,894592,6.750,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+851,2026-12-05 14:41,30,891265,6.733,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+852,2026-12-05 15:15,30,889051,6.713,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+853,2026-12-05 15:49,30,888272,6.711,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+854,2026-12-05 16:22,30,888977,6.709,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+855,2026-12-05 16:56,30,888152,6.706,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+856,2026-12-05 17:30,30,885515,6.689,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+857,2026-12-05 18:03,30,887132,6.702,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+858,2026-12-05 18:37,30,888479,6.711,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+859,2026-12-05 19:10,30,888462,6.709,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+860,2026-12-05 19:44,30,890571,6.726,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+861,2026-12-05 20:18,30,889529,6.717,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+862,2026-12-05 20:51,30,890204,6.723,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+863,2026-12-05 21:25,30,889642,6.716,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+864,2026-12-05 21:58,30,893237,6.743,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+865,2026-12-05 22:32,30,893564,6.745,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+866,2026-12-05 23:06,30,894130,6.751,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+867,2026-12-05 23:39,30,892597,6.739,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+868,2026-12-06 00:13,30,893430,6.742,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+869,2026-12-06 00:46,30,894797,6.755,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+870,2026-12-06 01:20,30,895531,6.758,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+871,2026-12-06 01:54,30,897753,6.776,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+872,2026-12-06 02:27,30,897708,6.775,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+873,2026-12-06 03:01,30,897878,6.773,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+874,2026-12-06 03:35,30,899570,6.790,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+875,2026-12-06 04:09,30,896750,6.762,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+876,2026-12-06 04:42,30,900088,6.789,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event)
+877,2026-12-06 05:16,30,900362,6.790,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS weekend series 05-06 Dec (30 min),"First ECON-D ZS task runs; L1 ROC0/3 thresholds clipped at 255 (about 69 L1 channels kept per event); run control hung after this run, no data until 08-Dec"
+878,2026-12-08 07:01,2,58907,1.681,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,2 min prep verify test,ECal HV off; not physics data
+879,2026-12-08 07:28,30,891950,6.736,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),L1 ROC0/3 thresholds clipped at 255 (re-leveled from 880)
+880,2026-12-08 08:04,45,1341994,9.480,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),45 min CI sample run; L1 ROC0/3 re-leveled (new pedestals from here)
+881,2026-12-08 08:52,30,894562,6.443,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 35 kept/event"
+882,2026-12-08 09:26,30,891804,6.351,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+883,2026-12-08 09:59,30,890304,6.299,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+884,2026-12-08 10:32,30,889269,6.282,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+885,2026-12-08 11:06,30,885283,6.314,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+886,2026-12-08 11:39,30,887847,6.276,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+887,2026-12-08 12:13,30,888865,6.833,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 142 kept/event"
+888,2026-12-08 12:46,30,889127,6.284,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+889,2026-12-08 13:20,30,889484,6.360,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 21 kept/event"
+890,2026-12-08 13:53,30,886260,6.269,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+891,2026-12-08 14:26,30,885764,6.291,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+892,2026-12-08 15:00,30,884969,6.256,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+893,2026-12-08 15:33,30,882455,7.059,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 184 kept/event"
+894,2026-12-08 16:07,30,883227,6.247,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+895,2026-12-08 16:40,30,881266,6.240,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+896,2026-12-08 17:13,30,882760,6.271,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+897,2026-12-08 17:47,30,880856,6.267,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+898,2026-12-08 18:20,30,881356,6.290,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+899,2026-12-08 18:53,30,880351,6.223,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+900,2026-12-08 19:27,30,882187,6.324,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 23 kept/event"
+901,2026-12-08 20:00,30,884211,6.251,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+902,2026-12-08 20:33,30,880622,6.227,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+903,2026-12-08 21:07,30,885086,6.360,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 30 kept/event"
+904,2026-12-08 21:40,30,885467,6.951,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 175 kept/event"
+905,2026-12-08 22:14,30,885833,6.258,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+906,2026-12-08 22:47,30,884428,6.251,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+907,2026-12-08 23:21,30,886359,6.320,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+908,2026-12-08 23:54,30,886538,7.010,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 170 kept/event"
+909,2026-12-09 00:28,30,887395,6.285,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+910,2026-12-09 01:01,30,887605,6.294,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+911,2026-12-09 01:34,30,888855,6.292,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+912,2026-12-09 02:08,30,886959,6.291,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+913,2026-12-09 02:41,30,884270,6.247,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+914,2026-12-09 03:14,30,888337,6.301,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+915,2026-12-09 03:48,30,886387,6.932,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 150 kept/event"
+916,2026-12-09 04:21,30,887639,6.660,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 107 kept/event"
+917,2026-12-09 04:54,30,887599,6.373,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 27 kept/event"
+918,2026-12-09 05:28,30,888396,6.297,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+919,2026-12-09 06:01,30,887533,6.269,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+920,2026-12-09 06:34,30,889490,6.474,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 58 kept/event"
+921,2026-12-09 07:08,30,887819,7.012,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 174 kept/event"
+922,2026-12-09 07:41,30,888396,6.292,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+923,2026-12-09 08:15,30,886710,6.275,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+924,2026-12-09 08:48,30,889381,6.320,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+925,2026-12-09 09:21,30,887286,6.276,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+926,2026-12-09 09:55,30,884617,6.258,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+927,2026-12-09 10:28,30,884912,6.263,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+928,2026-12-09 11:01,30,883967,6.255,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+929,2026-12-09 11:35,30,885709,6.291,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+930,2026-12-09 12:08,30,885443,6.261,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+931,2026-12-09 12:43,30,882609,6.244,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+932,2026-12-09 13:16,30,883646,7.145,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 169 kept/event"
+933,2026-12-09 13:50,30,883391,6.257,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+934,2026-12-09 14:24,30,881749,6.232,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+935,2026-12-09 14:57,30,881603,6.267,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+936,2026-12-09 15:30,30,878637,6.261,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+937,2026-12-09 16:04,30,880374,6.268,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+938,2026-12-09 16:37,30,878424,6.226,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+939,2026-12-09 17:11,30,880747,6.234,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+940,2026-12-09 17:44,30,881387,6.229,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+941,2026-12-09 18:17,30,877772,6.508,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 81 kept/event"
+942,2026-12-09 18:51,30,878249,6.222,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+943,2026-12-09 19:24,30,879161,6.227,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+944,2026-12-09 19:57,30,881303,6.237,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+945,2026-12-09 20:31,30,880896,6.281,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+946,2026-12-09 21:04,30,881547,6.238,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+947,2026-12-09 21:37,30,885525,6.276,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+948,2026-12-09 22:11,30,884043,6.246,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+949,2026-12-09 22:44,30,884428,6.293,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+950,2026-12-09 23:17,30,886318,6.277,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+951,2026-12-09 23:51,30,884787,6.254,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),L3 lost hits (flat peak sample)
+952,2026-12-10 00:25,30,888022,6.469,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 62 kept/event"
+953,2026-12-10 00:58,30,887442,6.460,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 55 kept/event"
+954,2026-12-10 01:31,30,888030,7.214,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 noisy whole run; L3 pedestal drift (weak L3 supply), L3 203 kept/event"
+955,2026-12-10 02:05,30,889252,6.618,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 94 kept/event"
+956,2026-12-10 02:39,30,888440,6.351,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 22 kept/event"
+957,2026-12-10 03:13,30,888952,6.536,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 ZS task failed, fallback thresholds (1 kept/event); L3 pedestal drift (weak L3 supply), L3 79 kept/event"
+958,2026-12-10 03:46,30,891054,6.295,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+959,2026-12-10 04:19,30,892582,6.392,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 22 kept/event"
+960,2026-12-10 04:53,30,892379,6.379,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 21 kept/event"
+961,2026-12-10 05:26,30,892227,6.492,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 54 kept/event"
+962,2026-12-10 06:00,30,891603,6.567,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 70 kept/event"
+963,2026-12-10 06:33,30,892308,6.312,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),
+964,2026-12-10 07:07,30,894269,6.542,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger,ZS series 08-10 Dec (30 min),"L3 pedestal drift (weak L3 supply), L3 47 kept/event"
+965,2026-12-11 10:39,1,700,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+966,2026-12-11 10:42,2,1201,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+967,2026-12-11 10:44,2,12009,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+968,2026-12-11 10:46,2,48041,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+969,2026-12-11 10:49,1,60035,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+970,2026-12-11 10:50,1,120065,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+971,2026-12-11 10:51,1,150073,0.001,tamasvami,,L0-L3,ROC0-3,,"ECal 3, HCal 5",TDAQ synthetic fixed rate,"DAQ rate scan, first attempt",Readout prep skipped (script guard); not usable
+972,2026-12-11 10:54,2,1201,0.003,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 10 Hz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+973,2026-12-11 10:56,2,12008,0.021,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 100 Hz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+974,2026-12-11 10:58,2,48039,0.075,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 400 Hz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+975,2026-12-11 11:01,1,60058,0.081,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 1 kHz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+976,2026-12-11 11:02,1,120310,0.188,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 2 kHz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+977,2026-12-11 11:03,1,150690,0.233,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 5 kHz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+978,2026-12-11 11:04,1,301279,0.389,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 10 kHz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz"
+979,2026-12-11 11:05,1,336227,0.457,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic fixed rate 20 kHz,"DAQ rate scan ZS (dead time, integrity)","No TS, no HCal trigger; 972 10 Hz ... 978 10 kHz, 979 20 kHz; dead time 53%"
+980,2026-12-11 11:06,5,300256,1.056,tamasvami,,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",TDAQ synthetic 1 kHz (HCal trigger stream recorded),HCal trigger emulation check with random triggers,No TS
+981,2026-12-11 11:14,5,219633,1.563,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),ZS series start with HCal planes 1/2 back on,Stopped on busy: light bursts in HCal plane 2 fire STC 9/11; not physics data
+982,2026-12-11 11:22,2,160921,1.141,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),ZS series start with HCal planes 1/2 back on,Stopped on busy: light bursts in HCal plane 2 fire STC 9/11; not physics data
+983,2026-12-11 11:26,2,186722,1.331,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),ZS series start with HCal planes 1/2 back on,Stopped on busy: light bursts in HCal plane 2 fire STC 9/11; not physics data
+984,2026-12-11 11:31,30,1008169,7.169,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","563 Hz, plane 2 quiet"
+985,2026-12-11 12:04,2,78884,0.564,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",Stopped to raise STC 9/11 thresholds
+986,2026-12-11 12:09,30,939708,6.652,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+987,2026-12-11 12:42,30,940601,6.698,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+988,2026-12-11 13:16,30,938919,6.986,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 95 kept/event"
+989,2026-12-11 13:49,30,941870,7.302,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 146 kept/event"
+990,2026-12-11 14:23,30,939820,6.692,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+991,2026-12-11 14:56,30,940722,6.653,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+992,2026-12-11 15:30,30,941391,6.709,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+993,2026-12-11 16:03,30,938778,6.658,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+994,2026-12-11 16:37,30,938934,6.641,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+995,2026-12-11 17:10,30,937903,6.642,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+996,2026-12-11 17:44,30,939763,6.661,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+997,2026-12-11 18:17,30,940672,6.662,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+998,2026-12-11 18:51,30,939705,6.645,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+999,2026-12-11 19:24,30,940376,6.654,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1000,2026-12-11 19:58,30,941188,6.662,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1001,2026-12-11 20:31,30,942667,6.665,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1002,2026-12-11 21:04,30,944405,6.695,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1003,2026-12-11 21:38,30,943122,6.672,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1004,2026-12-11 22:12,30,945537,6.687,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1005,2026-12-11 22:45,30,941971,6.659,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1006,2026-12-11 23:18,30,942920,6.666,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1007,2026-12-11 23:53,30,944303,6.733,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1008,2026-12-12 00:26,30,945296,6.712,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1009,2026-12-12 00:59,30,944318,6.751,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 20 kept/event"
+1010,2026-12-12 01:33,30,945619,7.164,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 122 kept/event"
+1011,2026-12-12 02:07,30,947559,7.257,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 119 kept/event"
+1012,2026-12-12 02:41,30,947321,6.864,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 47 kept/event"
+1013,2026-12-12 03:14,30,945763,6.689,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1014,2026-12-12 03:47,30,948469,6.709,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1015,2026-12-12 04:21,30,950922,6.751,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1016,2026-12-12 04:54,30,947679,6.752,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1017,2026-12-12 05:28,30,948983,6.945,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 68 kept/event"
+1018,2026-12-12 06:01,30,949884,6.712,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1019,2026-12-12 06:34,30,947547,6.717,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1020,2026-12-12 07:08,30,947116,6.705,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1021,2026-12-12 07:42,30,949248,6.711,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1022,2026-12-12 08:15,30,951164,6.772,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1023,2026-12-12 08:48,30,947658,6.709,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1024,2026-12-12 09:22,30,947851,6.710,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1025,2026-12-12 09:55,30,946928,6.704,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1026,2026-12-12 10:29,30,944601,6.682,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1027,2026-12-12 11:02,30,945516,6.683,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1028,2026-12-12 11:35,30,946369,6.723,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1029,2026-12-12 12:09,30,944878,6.715,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1030,2026-12-12 12:42,30,943505,6.674,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1031,2026-12-12 13:16,30,943018,6.790,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 36 kept/event"
+1032,2026-12-12 13:49,30,940154,6.809,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 47 kept/event"
+1033,2026-12-12 14:23,30,941016,6.665,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1034,2026-12-12 14:56,30,940891,6.653,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1035,2026-12-12 15:30,30,941490,6.657,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1036,2026-12-12 16:03,30,939249,6.641,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1037,2026-12-12 16:37,30,938397,6.644,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1038,2026-12-12 17:10,30,936424,6.924,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 89 kept/event"
+1039,2026-12-12 17:44,30,938410,6.877,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 69 kept/event"
+1040,2026-12-12 18:17,30,937376,6.651,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1041,2026-12-12 18:51,30,939823,6.650,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1042,2026-12-12 19:24,30,939632,6.659,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1043,2026-12-12 19:57,30,936510,6.669,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1044,2026-12-12 20:31,30,939984,6.650,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1045,2026-12-12 21:04,30,940986,6.672,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1046,2026-12-12 21:38,30,941428,7.896,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 206 kept/event"
+1047,2026-12-12 22:11,30,941562,6.662,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1048,2026-12-12 22:45,30,939916,6.927,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 78 kept/event"
+1049,2026-12-12 23:18,30,940984,6.660,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1050,2026-12-12 23:52,30,940283,6.648,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1051,2026-12-13 00:25,30,941892,6.796,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 35 kept/event"
+1052,2026-12-13 00:59,30,941649,6.662,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1053,2026-12-13 01:32,30,940739,6.660,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1054,2026-12-13 02:06,30,940103,6.660,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1055,2026-12-13 02:40,30,941600,7.038,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 102 kept/event"
+1056,2026-12-13 03:13,30,942236,6.817,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 46 kept/event"
+1057,2026-12-13 03:47,30,942717,6.659,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1058,2026-12-13 04:20,30,940611,6.649,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1059,2026-12-13 04:54,18,521258,3.728,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4)
+1060,2026-12-13 05:14,30,917866,6.638,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 41 kept/event"
+1061,2026-12-13 05:49,20,599158,4.475,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4); L3 pedestal drift (weak L3 supply), L3 88 kept/event"
+1062,2026-12-13 06:12,13,377158,3.073,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4); L3 pedestal drift (weak L3 supply), L3 183 kept/event"
+1063,2026-12-13 06:28,15,425493,3.046,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4)
+1064,2026-12-13 06:46,15,420960,3.092,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4); L3 pedestal drift (weak L3 supply), L3 59 kept/event"
+1065,2026-12-13 07:03,15,439550,3.142,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4)
+1066,2026-12-13 07:21,23,691273,4.928,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4)
+1067,2026-12-13 07:48,9,241815,1.830,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4); L3 pedestal drift (weak L3 supply), L3 94 kept/event"
+1068,2026-12-13 07:59,15,442681,3.138,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak); stopped early on ECal busy (FC4)
+1069,2026-12-13 08:17,30,941245,6.677,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1070,2026-12-13 08:50,30,942381,6.684,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1071,2026-12-13 09:24,30,938310,7.570,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on","STC 9/11 threshold 255 (plane 2 light leak); L3 pedestal drift (weak L3 supply), L3 174 kept/event"
+1072,2026-12-13 09:57,30,939003,6.636,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
+1073,2026-12-13 10:31,30,937462,6.629,tamasvami,PT,L0-L3 ZS,ROC0-3 ZS,,"ECal 3, HCal 5",HCal trigger (all bars),"ZS series 11-13 Dec (30 min), HCal planes 1/2 back on",STC 9/11 threshold 255 (plane 2 light leak)
