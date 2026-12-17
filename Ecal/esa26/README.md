@@ -71,3 +71,46 @@ builds the geometry of each run with it.
   +37.6 (runs 484-564, planes above and below). L2 and L3 agree within
   1.4 mm. DZ stays 0 (the residual vs track slope suggests about 8 mm, not
   applied).
+
+## quality
+
+EcalChannelQuality tables (`DetID,STATUS`, integer): one row per bad cell of
+module 0 in layers 0 to 3, cells without a row are good. Loaded by
+`LDMX.Ecal.esa26_conditions.esa26_quality()`; `EcalDigiProducer` and
+`EcalRecProducer` drop the cells with `STATUS & quality_mask` when
+`quality_name="EcalChannelQuality"` is set, so the simulation has the live
+area of the data. Analysis code outside `fire` can use
+`esa26_channel_status(run)`.
+
+STATUS bits: 1 not read out (no ROC, link or cell map entry), 2 dead,
+4 noisy or excluded, 8 bad ROC half (eRx).
+
+The tables are made by `make_quality.py` from the ldmx-sw cell map
+(`Ecal/data/esa26/cell_map.csv`) and the short list `bad_list.csv` (layer,
+pflib ROC, channels, run range):
+
+- Not read out (STATUS 1, all runs): every cell without a channel in the cell
+  map. L0 reads ROCs 1, 2, 4, 5 (rocmask 0x36: without it ROC 0 is absent
+  and the layer fails), L1 reads ROCs 0, 1, 3, 4 (ROC 5 hangs the layer's I2C
+  bus when configured; ROC 2 was read out in early November with a noisy
+  half 0, then left out), L3 reads ROCs 0, 2, 3 (ROCs 1, 4, 5 were on a weak
+  supply until 23-Nov and stayed out of the readout). Both 4-ROC layers read
+  8 eRx. 12 L1 edge channels have no cell (see the ldmx-sw map README).
+- Noisy (STATUS 4, all runs): channels masked in the ZS readout, L1 ROC1 ch 2,
+  18, 36, 39 and ROC4 ch 0-4, 36-44, L2 ROC1 ch 47, 70 and ROC5 ch 0, L3 ROC3
+  ch 51.
+- Bad halves (STATUS 8): L2 ROC2 half 0 in runs 443-451 (constant 0xCC word);
+  from run 634 L1 ROC0 half 1 and L2 ROC1 half 1 (no signal for about 20% of
+  muons in the December runs, worst for L2 in runs 790-820; not checked
+  before run 634).
+
+Good cells per layer (L0, L1, L2, L3), `index_v1_0_0.csv`:
+
+| runs | table | good cells |
+| --- | --- | --- |
+| 230-442, 452-633 | `v1_0_0/quality_r0230.csv` | 288, 259, 429, 215 |
+| 443-451 | `v1_0_0/quality_r0443.csv` | 288, 259, 393, 215 |
+| 634- | `v1_0_0/quality_r0634.csv` | 288, 223, 395, 215 |
+
+The table does not say which layers a run read out (see `RunLog/esa26`), nor
+run-level problems (e.g. L1 ZS in run 514, L3 noise in runs 550, 1137, 1142).
