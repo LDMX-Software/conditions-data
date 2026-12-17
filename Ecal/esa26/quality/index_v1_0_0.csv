@@ -1,0 +1,6 @@
+#   URLs are relative to the conditions base URL
+FIRST_RUN,LAST_RUN,RUNTYPE,URL
+230,442,"ANY","Ecal/esa26/quality/v1_0_0/quality_r0230.csv"
+443,451,"ANY","Ecal/esa26/quality/v1_0_0/quality_r0443.csv"
+452,633,"ANY","Ecal/esa26/quality/v1_0_0/quality_r0230.csv"
+634,-1,"ANY","Ecal/esa26/quality/v1_0_0/quality_r0634.csv"
