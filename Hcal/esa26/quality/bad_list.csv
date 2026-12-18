@@ -1,0 +1,43 @@
+# Bad bar ends of the ESA26 HCal, input of make_quality.py
+#   ROC = HGCROC 0-3, CHANNELS = HGCROC channels; only channels in the ldmx-sw HCal map have bar ends
+#   STATUS bits: 1 not read out, 2 dead, 4 no hits (ZS-masked or dead in a run series), 8 bad ROC half; LAST_RUN -1 = open
+#   Runs with no hits: occupancy per channel vs the ROC median in the hit tables of runs 315-1165 (< 5%, 2+ runs in a row)
+FIRST_RUN,LAST_RUN,ROC,CHANNELS,STATUS,REASON
+230,461,1,0-71,1,ROC1 not in the readout before 18-Nov
+230,964,0,"0-12,36-48",1,planes 1 and 2 CHANNEL_OFF and ZS-masked (02-Nov to 11-Dec)
+230,964,2,"0-12,36-48",1,planes 1 and 2 CHANNEL_OFF and ZS-masked (02-Nov to 11-Dec)
+230,-1,3,65,2,plane 11 strip 9 end 1 (J15) dead since bias-on
+230,340,3,64,2,plane 11 strip 10 end 1 (J15) dead
+355,356,3,64,2,plane 11 strip 10 end 1 (J15) dead
+364,397,3,64,2,plane 11 strip 10 end 1 (J15) dead
+408,410,3,64,2,plane 11 strip 10 end 1 (J15) dead; alive from run 426
+462,-1,1,36-39,2,plane 10 end 0 strips 0-3 (J9-1) dead
+965,-1,0,40-42,2,plane 1 end 0 strips 4-6 (J10) dead (runs 981-1050)
+879,-1,1,27,4,plane 12 strip 8 end 1 (J7-1) no hits from the 08-Dec ZS series (alive up to run 877)
+443,459,3,4,4,no hits
+621,622,3,4,4,no hits
+840,881,3,4,4,no hits
+919,925,3,4,4,no hits
+1011,1028,3,4,4,no hits
+1044,1073,3,4,4,no hits
+849,876,3,30,4,no hits
+879,1014,3,30,4,no hits
+1020,1051,3,30,4,no hits
+1060,1062,3,30,4,no hits
+517,518,3,63,4,no hits
+609,622,3,63,4,no hits
+1056,1071,3,63,4,no hits
+315,500,3,67,4,no hits
+512,518,3,67,4,no hits
+882,890,3,67,4,no hits
+926,954,3,67,4,no hits
+981,999,3,67,4,no hits
+1023,1028,3,67,4,no hits
+1043,1073,3,67,4,no hits
+502,518,0,22,4,no hits
+1017,1025,0,22,4,no hits
+1044,1073,0,22,4,no hits
+1056,1069,0,27,4,no hits
+802,817,2,27,4,no hits
+614,622,3,7,4,no hits
+617,622,3,40,4,no hits
