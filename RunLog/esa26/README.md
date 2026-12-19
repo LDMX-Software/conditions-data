@@ -49,3 +49,16 @@ software environment were taken by the TS (`eberzin`) or tracker
 (`mgignac`) groups, headless runs by `tamasvami`. The rest is from the DAQ
 run logs, scan logs, shift talks and analysis notes. Unknown
 systems are `?`; other empty fields are unknown too. Please fill in what you know.
+
+## Detector status condition
+
+`status/` turns this log plus the supply history into the `DetectorStatus`
+condition (ldmx-sw `LDMX.Conditions.esa26_status`): per run, one row per ECal
+layer (EcalID layer, module 0, cell 0) and one each for HCal, TS and tracker
+(subdetector ID only), with columns `HV` (1 on, 0 off, -1 unknown at run
+start), `HV_V` (volts), `HV_CHANGED` (1 if the supply tripped or ramped during
+the run) and `READOUT` (1, 0, or -1 for `read out` without layers).
+`status/hv_runs.csv` holds the supply volts per run, reconstructed on
+19-Dec-2026 from the HV hold, IV and power-up logs on the DAQ server; TS and
+tracker bias were not logged (-1). After adding runs here and to
+`hv_runs.csv`, run `python3 status/make_status.py` and commit the output.
