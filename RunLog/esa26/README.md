@@ -60,6 +60,8 @@ start), `HV_V` (volts), `HV_CHANGED` (1 if the supply tripped or ramped during
 the run) and `READOUT` (1, 0, or -1 for `read out` without layers).
 `status/hv_runs.csv` holds the supply volts per run, reconstructed on
 19-Dec-2026 from the HV hold, IV and power-up logs on the DAQ server. The
-tracker was off in all runs. TS bias was not logged: on in runs 1134-1287 (one
-reading, the rest inferred), off from run 1288, unknown (-1) before. After adding
+tracker was off in all runs. TS bias was not logged: up to run 1287 it is
+inferred from pulses in the TS data (on = 53 V, read once before run 1134 and
+assumed elsewhere), unknown (-1) in runs without TS readout, and off from run
+1288. After adding
 runs here and to `hv_runs.csv`, run `python3 status/make_status.py` and commit the output.
