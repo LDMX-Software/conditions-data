@@ -59,6 +59,6 @@ layer (EcalID layer, module 0, cell 0) and one each for HCal, TS and tracker
 start), `HV_V` (volts), `HV_CHANGED` (1 if the supply tripped or ramped during
 the run) and `READOUT` (1, 0, or -1 for `read out` without layers).
 `status/hv_runs.csv` holds the supply volts per run, reconstructed on
-19-Dec-2026 from the HV hold, IV and power-up logs on the DAQ server; TS and
-tracker bias were not logged (-1). After adding runs here and to
-`hv_runs.csv`, run `python3 status/make_status.py` and commit the output.
+19-Dec-2026 from the HV hold, IV and power-up logs on the DAQ server. The
+tracker was off in all runs; TS bias was not logged (-1). After adding runs here
+and to `hv_runs.csv`, run `python3 status/make_status.py` and commit the output.
